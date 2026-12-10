@@ -10,7 +10,12 @@
 **Go further**
 - [[Preparing PDFs|Preparing-PDFs]]
 - [[Certificates]]
-- [Reference guides](https://github.com/euronovate/ENMobileSDK/blob/main/docs/README.md)
+
+**Reference**
+- [[All guides|Reference-Guides]]
+- [[Android Integration Guide|Android-Integration-Guide]]
+- [[iOS Integration Guide|iOS-Integration-Guide]]
+- [[Licensing Reference|Licensing-Reference]]
 
 **Help**
 - [[Troubleshooting]]
