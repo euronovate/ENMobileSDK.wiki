@@ -45,7 +45,7 @@ dependencies {
 <summary>Only some modules?</summary>
 
 `com.euronovate:enmobilesdk` pulls in all nine modules. To keep the app smaller, declare only the ones you use
-instead: the list is in `android/INTEGRATION_ANDROID.md` of the zip.
+instead: the list is in the [Android integration guide](https://github.com/euronovate/ENMobileSDK/blob/main/docs/android/INTEGRATION_ANDROID.md).
 </details>
 
 ## 2. Add the files
@@ -243,5 +243,5 @@ When every required field is signed, **Confirm** in the bottom bar seals the doc
 ## Next steps
 
 - Sign your own PDFs: [[Preparing PDFs|Preparing-PDFs]]. Other sources (file path, base64): `ENDocumentSourceType`.
-- Your colors and fonts: themes in `android/docs/ENCore.md` of the zip.
+- Your colors and fonts: themes in [ENCore](https://github.com/euronovate/ENMobileSDK/blob/main/docs/android/ENCore.md).
 - Something went wrong: [[Troubleshooting]].

@@ -10,6 +10,7 @@
 **Go further**
 - [[Preparing PDFs|Preparing-PDFs]]
 - [[Certificates]]
+- [Reference guides](https://github.com/euronovate/ENMobileSDK/blob/main/docs/README.md)
 
 **Help**
 - [[Troubleshooting]]

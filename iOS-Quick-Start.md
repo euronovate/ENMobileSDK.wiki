@@ -171,5 +171,5 @@ When every required field is signed, **Confirm** in the bottom bar seals the doc
 ## Next steps
 
 - Sign your own PDFs: [[Preparing PDFs|Preparing-PDFs]].
-- Your colors and fonts: pass your own `ENTheme` to `with(customTheme:)` (`ios/docs` in the zip).
+- Your colors and fonts: pass your own `ENTheme` to `with(customTheme:)` ([iOS reference](https://github.com/euronovate/ENMobileSDK/blob/main/docs/README.md)).
 - Something went wrong: [[Troubleshooting]].

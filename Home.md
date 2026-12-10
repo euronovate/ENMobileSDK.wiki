@@ -50,4 +50,4 @@ Both modes seal the PDF, so any later change is detectable. The certificates inv
 - [[Build an App with AI|Build-an-App-with-AI]]: let a coding assistant create the starter app from the zip.
 - [[Troubleshooting]] and [[Sending Logs to Support|Sending-Logs-to-Support]].
 - [[Upgrading from 1.x|Migrating-from-1.x]].
-- Reference for every module and option: the `docs` folder in the zip.
+- Reference for every module and option: the [reference guides](https://github.com/euronovate/ENMobileSDK/blob/main/docs/README.md) (the same files are in the zip).
