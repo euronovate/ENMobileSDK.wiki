@@ -7,7 +7,7 @@ The user signs on the screen with a finger or a stylus; your app gets back a sea
 
 1. **Download** the zip for your platform from the [Releases](https://github.com/euronovate/ENMobileSDK/releases).
    It contains everything: libraries, a sample app and the docs. No accounts, no private repositories.
-2. **Ask for a license** at [support@euronovate.com](mailto:support@euronovate.com). The SDK does not start without
+2. **Ask for a license** at [info@euronovate.com](mailto:info@euronovate.com?subject=ENMobileSDK%20license%20request). The SDK does not start without
    one. See [[Licensing]].
 3. **Follow the quick start** for your platform, about 15 minutes from an empty project to a signed PDF:
 

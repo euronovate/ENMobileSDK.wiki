@@ -23,6 +23,6 @@
 | No signature field in the document | both | the PDF has no signature tag: see [[Preparing PDFs|Preparing-PDFs]] |
 | Stylus or finger refused on the pad | both | `signatureSourceType` limits the input: use `Any` / `.any` |
 
-Still stuck? Write to [support@euronovate.com](mailto:support@euronovate.com) or open an
+Still stuck? Open a ticket on the [Euronovate Support Platform](https://support.euronovate.com/redmine) or an
 [issue](https://github.com/euronovate/ENMobileSDK/issues) with the SDK log:
 [[Sending Logs to Support|Sending-Logs-to-Support]].

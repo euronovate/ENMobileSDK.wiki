@@ -30,8 +30,8 @@ The sample apps in the zip have this button.
 
 ## 2. Reproduce the problem, then send
 
-Reproduce the problem on the device, tap **Send logs** and send the zip to
-[support@euronovate.com](mailto:support@euronovate.com), or attach it to a
+Reproduce the problem on the device, tap **Send logs** and attach the zip to a ticket on the
+[Euronovate Support Platform](https://support.euronovate.com/redmine), or to a
 [GitHub issue](https://github.com/euronovate/ENMobileSDK/issues). Add:
 
 - SDK version, device model and OS version;

@@ -4,7 +4,7 @@ The SDK starts only with a valid license. Android and iOS are separate licenses.
 
 ## Get a license
 
-Write to [support@euronovate.com](mailto:support@euronovate.com?subject=ENMobileSDK%20license%20request) with:
+Write to [info@euronovate.com](mailto:info@euronovate.com?subject=ENMobileSDK%20license%20request) with:
 
 - company and contact person;
 - app name, Android **package name** and/or iOS **bundle identifier**;

@@ -27,8 +27,8 @@ Pass it in FES mode too: the SDK needs it to complete the signature even when th
 the PDF.
 
 **Expiry: 6 July 2029.** A later SDK release will ship its replacement; update the file in your app before that
-date. To use a certificate whose private key you or a third party (for example a notary) holds, write to
-[support@euronovate.com](mailto:support@euronovate.com).
+date. To use a certificate whose private key you or a third party (for example a notary) holds, open a ticket on the
+[Euronovate Support Platform](https://support.euronovate.com/redmine).
 
 ## Seal certificate
 
