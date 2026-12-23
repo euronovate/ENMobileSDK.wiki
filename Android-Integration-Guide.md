@@ -1,10 +1,10 @@
-> Online copy of `android/INTEGRATION_ANDROID.md` from the ENMobileSDK 2.0.1 release zips. Paths such as `sample/` refer to the unzipped package: [download it](https://github.com/euronovate/ENMobileSDK/releases/latest).
+> Online copy of `android/INTEGRATION_ANDROID.md` from the ENMobileSDK 2.0.2 release zips. Paths such as `sample/` refer to the unzipped package: [download it](https://github.com/euronovate/ENMobileSDK/releases/latest).
 
 # ENMobileSDK Android (native) — Integration Guide
 
 Modular Kotlin SDK for digitally signing PDF documents. Delivered as a **local Maven repository** with precompiled modules (AAR) — no private repository or credentials required.
 
-**SDK version**: 2.0.1 · **minSdk** 21 · **compileSdk** 36 · **JDK** 17+
+**SDK version**: 2.0.2 · **minSdk** 21 · **compileSdk** 36 · **JDK** 17+
 
 ---
 
@@ -35,7 +35,7 @@ Gradle downloads from `google()`, `mavenCentral()` and `jitpack.io`.
 
 ```kotlin
 dependencies {
-    implementation("com.euronovate:enmobilesdk:2.0.1")
+    implementation("com.euronovate:enmobilesdk:2.0.2")
 }
 ```
 
@@ -46,15 +46,15 @@ libraries) from the module POMs. In the app's `build.gradle(.kts)`:
 
 ```kotlin
 dependencies {
-    implementation("com.euronovate.mobilesdk:core:2.0.1")
-    implementation("com.euronovate.bio:bio:2.0.1")
-    implementation("com.euronovate.pdfmiddleware:pdfMiddleware:2.0.1")
-    implementation("com.euronovate.presenter:presenter:2.0.1")
-    implementation("com.euronovate.signaturebox:signaturebox:2.0.1")
-    implementation("com.euronovate.softserver:softserver:2.0.1")
-    implementation("com.euronovate.pubsub:pubsub:2.0.1")
-    implementation("com.euronovate.viewer:viewer:2.0.1")
-    implementation("com.euronovate.digitalsignage:digitalsignage:2.0.1")
+    implementation("com.euronovate.mobilesdk:core:2.0.2")
+    implementation("com.euronovate.bio:bio:2.0.2")
+    implementation("com.euronovate.pdfmiddleware:pdfMiddleware:2.0.2")
+    implementation("com.euronovate.presenter:presenter:2.0.2")
+    implementation("com.euronovate.signaturebox:signaturebox:2.0.2")
+    implementation("com.euronovate.softserver:softserver:2.0.2")
+    implementation("com.euronovate.pubsub:pubsub:2.0.2")
+    implementation("com.euronovate.viewer:viewer:2.0.2")
+    implementation("com.euronovate.digitalsignage:digitalsignage:2.0.2")
 }
 ```
 
@@ -222,7 +222,7 @@ Detailed reference for each module in [`docs/`](Reference-Guides):
 
 ## 7. Sample demo — Local FES/FEA signing (standalone buildable)
 
-The demo in `sample/` is a **self-contained Gradle project** (`gradlew` wrapper, `settings.gradle.kts`, `build.gradle.kts`, `gradle.properties`, `libs.versions.toml`), module `app`. It pulls the SDK from the local Maven repo `sample/../maven` with the single line `implementation("com.euronovate:enmobilesdk:2.0.1")`.
+The demo in `sample/` is a **self-contained Gradle project** (`gradlew` wrapper, `settings.gradle.kts`, `build.gradle.kts`, `gradle.properties`, `libs.versions.toml`), module `app`. It pulls the SDK from the local Maven repo `sample/../maven` with the single line `implementation("com.euronovate:enmobilesdk:2.0.2")`.
 
 It is **minimal**: it signs a PDF **locally** in **FES** or **FEA** mode, picking the document from the bundled sample list **or from a file on the device** (Storage Access Framework). **Offline** license: paste your JWT in `MainActivity.kt` (the published sample contains no license), no server required.
 

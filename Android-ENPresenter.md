@@ -1,4 +1,4 @@
-> Online copy of `android/docs/ENPresenter.md` from the ENMobileSDK 2.0.1 release zips. Paths such as `sample/` refer to the unzipped package: [download it](https://github.com/euronovate/ENMobileSDK/releases/latest).
+> Online copy of `android/docs/ENPresenter.md` from the ENMobileSDK 2.0.2 release zips. Paths such as `sample/` refer to the unzipped package: [download it](https://github.com/euronovate/ENMobileSDK/releases/latest).
 
 # ENPresenter
 

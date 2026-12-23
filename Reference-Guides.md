@@ -1,4 +1,4 @@
-# Reference guides (ENMobileSDK 2.0.1)
+# Reference guides (ENMobileSDK 2.0.2)
 
 The same guides you find in the release zips, to read them online. Start from the
 quick starts of this wiki, then use these pages for the details.

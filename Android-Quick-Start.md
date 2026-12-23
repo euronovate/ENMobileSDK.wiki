@@ -37,7 +37,7 @@ android {
 }
 
 dependencies {
-    implementation("com.euronovate:enmobilesdk:2.0.1")   // every module in one line
+    implementation("com.euronovate:enmobilesdk:2.0.2")   // every module in one line
 }
 ```
 

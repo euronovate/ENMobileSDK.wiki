@@ -1,11 +1,11 @@
-> Online copy of `ios/INTEGRATION_IOS.md` from the ENMobileSDK 2.0.1 release zips. Paths such as `sample/` refer to the unzipped package: [download it](https://github.com/euronovate/ENMobileSDK/releases/latest).
+> Online copy of `ios/INTEGRATION_IOS.md` from the ENMobileSDK 2.0.2 release zips. Paths such as `sample/` refer to the unzipped package: [download it](https://github.com/euronovate/ENMobileSDK/releases/latest).
 
 # ENMobileSDK iOS (native) — Integration Guide
 
 Modular Swift/Obj-C SDK for digitally signing PDF documents. Delivered as a **local Swift package** of signed binary
 XCFrameworks: no CocoaPods, no private repository, no download at build time.
 
-**SDK version**: 2.0.1 · **deployment target** iOS 15.0 · **Xcode** 26 or later (built with
+**SDK version**: 2.0.2 · **deployment target** iOS 15.0 · **Xcode** 26 or later (built with
 Xcode 26.6: the binaries work with that version and every later one)
 
 ---
